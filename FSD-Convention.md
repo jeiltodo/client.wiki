@@ -8,7 +8,8 @@
 
 - 슬라이스가 있을 땐 공개 api는 slice하위(도메인)의 index에서 export합니다.
 
-
+- shared/hooks - 로직에 바로쓸 것
+- shared/lib - 어딘가에서 사용되는 순수 함수
   
 
 Layer | 역할 | ui segments 예시
