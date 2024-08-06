@@ -1,3 +1,7 @@
+### ☑️ 새로운 feature에 대한 conflict만 해결 할 수 있도록 <br/> feature branch에서 `git pull develop`을 한 뒤에 feature branch를 develop에 push합니다.
+
+<br/><br/><br/>
+
 -- COMMIT END ---
 
 ## <타입> 리스트
