@@ -1,0 +1,2 @@
+- 내부에서만 쓰이는 컴포넌트 props의 interface는 `Props`로 합니다.
+- export해서 쓰이는 interface는 `TodoItemProps`와 같은 형식으로 작성합니다.
